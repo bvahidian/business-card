@@ -11,18 +11,17 @@
 <meta property="og:image" content="https://bvahidian.github.io/business-card/avatar.jpg">
 <meta name="theme-color" content="#f5efe3">
 <link rel="icon" href="avatar.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/BaacheeGrotesk.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Baachee Grotesk";src:url(fonts/BaacheeGrotesk.woff2) format("woff2");font-weight:400 700;font-stretch:87.5% 100%;font-style:normal;font-display:swap}
 html,body{margin:0;height:100%}
 *{box-sizing:border-box}
-.pv{background:linear-gradient(165deg,#f5efe3,#ebe2cf);color:#221f20;font-family:'Space Grotesk',system-ui,sans-serif;padding:48px 20px 88px;display:flex;justify-content:center;min-height:100vh;min-height:100dvh}
+.pv{background:linear-gradient(165deg,#f5efe3,#ebe2cf);color:#221f20;font-family:"Baachee Grotesk",system-ui,sans-serif;padding:48px 20px 88px;display:flex;justify-content:center;min-height:100vh;min-height:100dvh}
 .pc{width:100%;max-width:580px;text-align:center}
 .av{width:176px;height:220px;border-radius:24px;margin:0 auto 16px;overflow:hidden;background:#221f20}
 .av img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
-h1{font-size:24px;line-height:1.15;margin:0 0 6px;font-weight:700}
-.bio{margin:0 auto 14px;max-width:42ch;opacity:.86;font-size:15px;line-height:1.45}
+h1{font-size:24px;line-height:1.15;margin:0 0 6px;font-weight:600;font-stretch:87.5%;letter-spacing:-0.02em}
+.bio{font-weight:400;margin:0 auto 14px;max-width:42ch;opacity:.86;font-size:15px;line-height:1.45}
 .soc{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;margin-bottom:22px}
 .soc a{width:44px;height:44px;display:grid;place-items:center;color:inherit;border-radius:50%}
 .soc svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
